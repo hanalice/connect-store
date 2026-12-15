@@ -2,6 +2,13 @@
 
 AI shopping assistant with human-in-the-loop (HITL) order approval on a performant React catalog. Ask naturally — the agent searches, adds to cart, proposes an order; you approve, reject, or edit first.
 
+## Demo（HITL 下单审批闭环）
+
+![HITL order approval demo](docs/demo/connect-store-hitl-demo.gif)
+
+10s 确定性 demo（mock BFF，零 LLM 调用）：商品列表 `/` → 点击进入「AI 导购」→ 自然语言下单 → `placeOrder` 审批卡 → 确认下单 → 订单号回执。
+省流量版本：`docs/demo/connect-store-hitl-demo.mp4`（72 KB）/ `.webm`（210 KB）/ 封面 `poster.jpg`；说明见 [`docs/demo/README.md`](docs/demo/README.md)。
+
 <!--
 讲述大纲（≤300s）
 1 Features 45s：口语购物；工具=检索/详情/加购/清空/下单；三出边 approve/reject(AI 重规划)/edit；TTL 300s+HMAC 双拦截。
